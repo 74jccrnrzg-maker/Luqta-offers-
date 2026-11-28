@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="اكتشف أفضل عروض وتخفيضات المحلات والمولات في مكان واحد.">
+  <title>لقطة | دليل العروض والتخفيضات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="لقطة الصفحة الرئيسية"><span class="brand-mark">ل</span><span>لقطة</span></a>
+    <nav><a href="#offers">العروض</a><a href="#about">عن الموقع</a></nav>
+    <a class="submit-link" href="#add-offer">أضف عرضك</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">التوفير صار أسهل</span>
+        <h1>كل العروض اللي تهمك،<br><em>في مكان واحد.</em></h1>
+        <p>اكتشف تخفيضات المحلات والمولات القريبة منك، وقارن العروض قبل ما تشتري.</p>
+        <a class="hero-btn" href="#offers">اكتشف العروض <span>←</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="sale-card card-one"><small>خصم يصل إلى</small><strong>70%</strong><span>تخفيضات الموسم</span></div>
+        <div class="sale-card card-two"><span class="tag">عرض اليوم</span><strong>وفر أكثر</strong><small>على اختياراتك</small></div>
+        <div class="floating-star">✦</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>كل يوم</strong><span>عروض جديدة</span></div>
+      <div><strong>سهولة</strong><span>في البحث والمقارنة</span></div>
+      <div><strong>توفير</strong><span>على مشترياتك</span></div>
+    </section>
+
+    <section class="offers-section" id="offers">
+      <div class="section-heading">
+        <div><span class="eyebrow">اختياراتنا لك</span><h2>العروض الحالية</h2></div>
+        <span class="result-count" id="resultCount">نعرض 6 عروض</span>
+      </div>
+      <div class="filters">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="ابحث عن محل أو منتج..."></label>
+        <select id="cityFilter" aria-label="اختر المدينة">
+          <option value="">كل المدن</option><option>صلالة</option><option>مسقط</option><option>صحار</option><option>نزوى</option>
+        </select>
+        <select id="categoryFilter" aria-label="اختر التصنيف">
+          <option value="">كل التصنيفات</option><option>الأزياء</option><option>الإلكترونيات</option><option>المنزل</option><option>الجمال</option><option>الأغذية</option>
+        </select>
+        <select id="discountFilter" aria-label="أقل نسبة خصم">
+          <option value="0">أي خصم</option><option value="20">خصم 20% وأكثر</option><option value="40">خصم 40% وأكثر</option><option value="60">خصم 60% وأكثر</option>
+        </select>
+      </div>
+      <div class="offer-grid" id="offerGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>ما لقينا عروض تطابق بحثك. جرّب تغيير الفلاتر.</div>
+    </section>
+
+    <section class="cta" id="add-offer">
+      <div><span class="eyebrow">لأصحاب المحلات</span><h2>عندك عرض يستاهل ينشاف؟</h2><p>خلّ عروضك توصل لعملاء أكثر.</p></div>
+      <a href="mailto:hello@example.com?subject=إضافة%20عرض%20جديد">تواصل لإضافة عرض <span>←</span></a>
+    </section>
+
+    <section class="about" id="about"><h2>عن لقطة</h2><p>لقطة دليل تجريبي يجمع عروض وتخفيضات المتاجر في مكان واحد. المعلومات المعروضة حالياً أمثلة توضيحية وليست عروضاً مؤكدة.</p></section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">ل</span><span>لقطة</span></a><span>© 2026 لقطة — نموذج أولي</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
