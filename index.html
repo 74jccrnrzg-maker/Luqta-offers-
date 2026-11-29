@@ -3,68 +3,60 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="اكتشف أفضل عروض وتخفيضات المحلات والمولات في مكان واحد.">
-  <title>لقطة | دليل العروض والتخفيضات</title>
+  <meta name="description" content="وفر لي - اكتشف أفضل العروض والتخفيضات في المحلات والمولات القريبة منك.">
+  <title>وفر لي | دليلك للعروض والتخفيضات</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#" aria-label="لقطة الصفحة الرئيسية"><span class="brand-mark">ل</span><span>لقطة</span></a>
-    <nav><a href="#offers">العروض</a><a href="#about">عن الموقع</a></nav>
-    <a class="submit-link" href="#add-offer">أضف عرضك</a>
+    <a class="brand" href="#"><span class="brand-mark">و</span><span>وفر لي</span></a>
+    <nav><a href="#offers">العروض</a><a href="#how">كيف يعمل؟</a><a href="#add-offer">أضف عرضك</a></nav>
+    <a class="header-cta" href="#offers">اكتشف العروض</a>
   </header>
 
   <main>
     <section class="hero">
       <div class="hero-content">
-        <span class="eyebrow">التوفير صار أسهل</span>
-        <h1>كل العروض اللي تهمك،<br><em>في مكان واحد.</em></h1>
-        <p>اكتشف تخفيضات المحلات والمولات القريبة منك، وقارن العروض قبل ما تشتري.</p>
-        <a class="hero-btn" href="#offers">اكتشف العروض <span>←</span></a>
+        <span class="eyebrow">كل التوفير في مكان واحد</span>
+        <h1>خلّ التوفير<br><span>عادة يومية.</span></h1>
+        <p>اكتشف عروض المحلات والمولات، وقارن التخفيضات قبل ما تشتري.</p>
+        <a class="primary-btn" href="#offers">شوف العروض <span>←</span></a>
+        <div class="hero-note"><span class="dot"></span> عروض وتخفيضات تتجدد باستمرار</div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="sun"></div><div class="sale-card card-one"><small>خصم يصل إلى</small><strong>70%</strong><span>تخفيضات الموسم</span></div>
-        <div class="sale-card card-two"><span class="tag">عرض اليوم</span><strong>وفر أكثر</strong><small>على اختياراتك</small></div>
-        <div class="floating-star">✦</div>
+      <div class="hero-art" aria-label="رسمة توضيحية للتوفير">
+        <div class="sun"></div>
+        <div class="discount-card"><span>خصم</span><strong>50%</strong><small>وفر أكثر</small></div>
+        <div class="coin coin-one">ر.ع</div><div class="coin coin-two">٪</div>
+        <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div>
       </div>
     </section>
 
-    <section class="stats">
-      <div><strong>كل يوم</strong><span>عروض جديدة</span></div>
-      <div><strong>سهولة</strong><span>في البحث والمقارنة</span></div>
-      <div><strong>توفير</strong><span>على مشترياتك</span></div>
+    <section class="search-panel" aria-label="البحث عن العروض">
+      <div class="search-box"><span>⌕</span><input id="search" type="search" placeholder="ابحث عن محل أو منتج..." aria-label="ابحث عن محل أو منتج"></div>
+      <select id="city" aria-label="اختر المدينة"><option value="">كل المدن</option><option>صلالة</option><option>مسقط</option><option>صحار</option><option>نزوى</option></select>
+      <select id="category" aria-label="اختر التصنيف"><option value="">كل التصنيفات</option><option>أزياء</option><option>إلكترونيات</option><option>مطاعم</option><option>منزل</option><option>جمال</option></select>
+      <select id="discount" aria-label="نسبة الخصم"><option value="0">أي خصم</option><option value="20">20% وأكثر</option><option value="30">30% وأكثر</option><option value="50">50% وأكثر</option></select>
     </section>
 
     <section class="offers-section" id="offers">
-      <div class="section-heading">
-        <div><span class="eyebrow">اختياراتنا لك</span><h2>العروض الحالية</h2></div>
-        <span class="result-count" id="resultCount">نعرض 6 عروض</span>
+      <div class="section-heading"><div><span class="eyebrow">اختيارات وفر لي</span><h2>عروض تستاهل</h2></div><span class="results-count" id="count">6 عروض</span></div>
+      <div class="offer-grid" id="offer-grid">
+        <article class="offer-card" data-city="صلالة" data-category="أزياء" data-discount="30" data-search="أزياء ملابس فاشن"><div class="offer-image fashion"><span class="tag">خصم 30%</span><span class="product-symbol">✦</span></div><div class="offer-info"><div class="offer-meta"><span>أزياء</span><span>صلالة</span></div><h3>تخفيضات الموسم</h3><p>خصم على تشكيلة مختارة من الملابس</p><div class="offer-bottom"><strong>حتى 30% خصم</strong><span>عرض تجريبي</span></div></div></article>
+        <article class="offer-card" data-city="مسقط" data-category="إلكترونيات" data-discount="20" data-search="إلكترونيات سماعات جوال"><div class="offer-image tech"><span class="tag">خصم 20%</span><span class="product-symbol">⌁</span></div><div class="offer-info"><div class="offer-meta"><span>إلكترونيات</span><span>مسقط</span></div><h3>عروض الأجهزة</h3><p>وفّر على إكسسوارات وأجهزة مختارة</p><div class="offer-bottom"><strong>حتى 20% خصم</strong><span>عرض تجريبي</span></div></div></article>
+        <article class="offer-card" data-city="صلالة" data-category="مطاعم" data-discount="25" data-search="مطاعم وجبات قهوة"><div class="offer-image food"><span class="tag">خصم 25%</span><span class="product-symbol">☕</span></div><div class="offer-info"><div class="offer-meta"><span>مطاعم</span><span>صلالة</span></div><h3>وقت القهوة</h3><p>عروض على مشروبات ووجبات محددة</p><div class="offer-bottom"><strong>حتى 25% خصم</strong><span>عرض تجريبي</span></div></div></article>
+        <article class="offer-card" data-city="صحار" data-category="منزل" data-discount="40" data-search="منزل ديكور أثاث"><div class="offer-image home"><span class="tag">خصم 40%</span><span class="product-symbol">⌂</span></div><div class="offer-info"><div class="offer-meta"><span>منزل</span><span>صحار</span></div><h3>لمسات للبيت</h3><p>تخفيضات على منتجات منزلية مختارة</p><div class="offer-bottom"><strong>حتى 40% خصم</strong><span>عرض تجريبي</span></div></div></article>
+        <article class="offer-card" data-city="مسقط" data-category="جمال" data-discount="50" data-search="جمال عناية مكياج"><div class="offer-image beauty"><span class="tag">خصم 50%</span><span class="product-symbol">✿</span></div><div class="offer-info"><div class="offer-meta"><span>جمال</span><span>مسقط</span></div><h3>اختيارات الجمال</h3><p>خصومات على منتجات العناية والجمال</p><div class="offer-bottom"><strong>حتى 50% خصم</strong><span>عرض تجريبي</span></div></div></article>
+        <article class="offer-card" data-city="نزوى" data-category="أزياء" data-discount="35" data-search="أزياء أحذية شنط"><div class="offer-image shoes"><span class="tag">خصم 35%</span><span class="product-symbol">◇</span></div><div class="offer-info"><div class="offer-meta"><span>أزياء</span><span>نزوى</span></div><h3>ستايل جديد</h3><p>تخفيضات على أحذية وحقائب مختارة</p><div class="offer-bottom"><strong>حتى 35% خصم</strong><span>عرض تجريبي</span></div></div></article>
       </div>
-      <div class="filters">
-        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="ابحث عن محل أو منتج..."></label>
-        <select id="cityFilter" aria-label="اختر المدينة">
-          <option value="">كل المدن</option><option>صلالة</option><option>مسقط</option><option>صحار</option><option>نزوى</option>
-        </select>
-        <select id="categoryFilter" aria-label="اختر التصنيف">
-          <option value="">كل التصنيفات</option><option>الأزياء</option><option>الإلكترونيات</option><option>المنزل</option><option>الجمال</option><option>الأغذية</option>
-        </select>
-        <select id="discountFilter" aria-label="أقل نسبة خصم">
-          <option value="0">أي خصم</option><option value="20">خصم 20% وأكثر</option><option value="40">خصم 40% وأكثر</option><option value="60">خصم 60% وأكثر</option>
-        </select>
-      </div>
-      <div class="offer-grid" id="offerGrid"></div>
-      <div class="empty-state" id="emptyState" hidden>ما لقينا عروض تطابق بحثك. جرّب تغيير الفلاتر.</div>
+      <p class="empty-state" id="empty" hidden>ما لقينا عروض تطابق بحثك. جرّب تغيّر خيارات البحث.</p>
+      <p class="demo-note">تنبيه: العروض الظاهرة هنا تجريبية لأغراض تصميم الموقع، وليست عروضاً مؤكدة.</p>
     </section>
 
-    <section class="cta" id="add-offer">
-      <div><span class="eyebrow">لأصحاب المحلات</span><h2>عندك عرض يستاهل ينشاف؟</h2><p>خلّ عروضك توصل لعملاء أكثر.</p></div>
-      <a href="mailto:hello@example.com?subject=إضافة%20عرض%20جديد">تواصل لإضافة عرض <span>←</span></a>
-    </section>
+    <section class="how-section" id="how"><span class="eyebrow">التوفير صار أسهل</span><h2>كيف يعمل وفر لي؟</h2><div class="steps"><div><b>01</b><h3>ابحث</h3><p>اختر مدينتك والتصنيف اللي يناسبك.</p></div><div><b>02</b><h3>اكتشف</h3><p>تصفح العروض وقارن التخفيضات.</p></div><div><b>03</b><h3>وفّر</h3><p>توجه للمحل واستفد من العرض بعد التأكد منه.</p></div></div></section>
 
-    <section class="about" id="about"><h2>عن لقطة</h2><p>لقطة دليل تجريبي يجمع عروض وتخفيضات المتاجر في مكان واحد. المعلومات المعروضة حالياً أمثلة توضيحية وليست عروضاً مؤكدة.</p></section>
+    <section class="add-section" id="add-offer"><div><span class="eyebrow">لأصحاب المحلات</span><h2>عندك عرض؟<br>خلّ الناس تعرفه.</h2><p>أرسل تفاصيل عرضك ليظهر ضمن العروض بعد مراجعته.</p></div><a class="primary-btn" href="mailto:hello@example.com?subject=إضافة%20عرض%20في%20وفر%20لي">أرسل عرضك <span>←</span></a></section>
   </main>
-
-  <footer><a class="brand" href="#"><span class="brand-mark">ل</span><span>لقطة</span></a><span>© 2026 لقطة — نموذج أولي</span></footer>
+  <footer><a class="brand" href="#"><span class="brand-mark">و</span><span>وفر لي</span></a><p>دليلك للتوفير والعروض في مكان واحد.</p><small>© 2026 وفر لي</small></footer>
   <script src="script.js"></script>
 </body>
 </html>
